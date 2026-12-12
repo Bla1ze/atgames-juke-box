@@ -16,6 +16,8 @@ little holiday surprise.**
   starts.
 - **New:** a "Christmas" easter egg has been added. Go find it. 🎄
 
+Thanks to PCReaper for submitting bugs.
+
 ## 2.8 — 26 November 2026
 
 **One search for everything, and A–Z jumps in long lists.**
