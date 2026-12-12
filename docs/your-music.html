@@ -91,6 +91,7 @@ footer a { color: var(--dim); }
     <h1>Your <span>music</span></h1>
     <p class="lead">Put your own songs on a USB drive and Jukebox turns them into a library by album and artist, with album art on the backglass.</p>
     <ul class="toc">
+      <li><a href="#install">Installing</a></li>
       <li><a href="#setup">Setting up</a></li>
       <li><a href="#wifi">Over Wi-Fi</a></li>
       <li><a href="#plex">Plex</a></li>
@@ -107,8 +108,27 @@ footer a { color: var(--dim); }
 <main>
   <div class="wrap">
 
-    <h2 id="setup">Setting <span>up</span></h2>
-    <p>Jukebox looks for a folder named <code>music</code> at the <b>root of a USB drive</b>, and scans it and every folder inside it.</p>
+    <h2 id="install">Installing <span>Jukebox</span></h2>
+    <p>Jukebox runs from the USB drive you plug into the cabinet. You only do this once: after that, Jukebox updates itself.</p>
+    <ol class="steps">
+      <li>Download <code>jukebox-app.zip</code> from the <a href="https://github.com/Bla1ze/atgames-juke-box/releases/latest">latest release</a>.</li>
+      <li>Unzip it. You get <code>jukebox-app.elf</code>, <code>jukebox-app.png</code>, <code>jukebox-app.xml</code> and a <code>licenses</code> folder.</li>
+      <li>On the USB drive, open the <code>external</code> folder at the root (create it if it isn't there) and make a folder named <code>jukebox-app</code> inside it.</li>
+      <li>Copy everything from the zip into <code>external/jukebox-app/</code>. The files must sit directly in that folder, not in another folder inside it.</li>
+      <li>Eject the drive, plug it into the cabinet, and start <b>Jukebox</b> from the menu.</li>
+    </ol>
+    <pre><code>USB DRIVE (root)
+├── external/
+│   └── jukebox-app/
+│       ├── jukebox-app.elf
+│       ├── jukebox-app.png
+│       ├── jukebox-app.xml
+│       └── licenses/
+└── music/          (your songs, see below)</code></pre>
+    <div class="note"><b>Already on your drive?</b> If you have Jukebox 2.2 or newer, you don't need to do this again: a banner on the main menu offers each new version.</div>
+
+    <h2 id="setup">Setting <span>up</span> your music</h2>
+    <p>Jukebox looks for a folder named <code>music</code> at the <b>root of a USB drive</b> (next to <code>external</code>, not inside it), and scans it and every folder inside it.</p>
     <ol class="steps">
       <li>On a computer, open the USB drive.</li>
       <li>Create a folder named <code>music</code> (all lowercase) at the drive's root, not inside another folder.</li>
