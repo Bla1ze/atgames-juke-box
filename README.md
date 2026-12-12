@@ -20,7 +20,18 @@ and AVI videos.
 
 ---
 
-## ✨ New in 2.8
+## ✨ New in 3.0
+
+- **Plex albums, sorted like Plex.** An artist's albums are grouped the way
+  Plex's own artist page groups them: Albums, Singles & EPs, Live Albums,
+  Compilations, Soundtracks and more, each newest first, with the year on every
+  album. Search results show the same labels.
+- **Every Plex server.** Jukebox plays from every Plex server your account can
+  reach, and each library shows which server it's on. If you linked Plex before
+  3.0, it finds your other servers on its own.
+- **A "Christmas" easter egg** has been added. Go find it. 🎄
+
+## New in 2.8
 
 - **One search for everything.** Search looks through your USB music, Plex,
   radio and YouTube at once. Each result shows where it was found, and
@@ -278,14 +289,18 @@ If you run a **Plex Media Server** with a Music library, Jukebox can play it.
 3. Jukebox finds your server on its own and remembers the link, so this is a
    one-time step. Next time, **Plex** opens straight to your library.
 4. Browse **artists**, then **albums**, then tracks (`Start` opens, `Back` goes up
-   a level). Pick an album or a track and it plays like local music: the queue
-   continues, `←/→` skip, covers show on **Now Playing** and each track shows its
-   own artist.
+   a level). An artist's albums are grouped like Plex's own artist page (Albums,
+   Singles & EPs, Live Albums, Compilations and so on, newest first). Pick an
+   album or a track and it plays like local music: the queue continues, `←/→`
+   skip, covers show on **Now Playing** and each track shows its own artist.
 
 Good to know:
 
 - Plex needs the cabinet to reach your server over the network, and it needs
   internet once to link. A **Music** library has to exist on the server.
+- With more than one Plex server on your account (your own and a friend's, say),
+  Jukebox lists the music libraries from all of them and shows which server each
+  one is on.
 - On your home network Jukebox connects straight to the server. If your server
   runs in **Docker** (or advertises only an internal address), the cabinet can't
   find its local address and goes out through the internet instead, which works

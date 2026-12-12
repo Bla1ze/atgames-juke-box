@@ -1,5 +1,21 @@
 # Changelog
 
+## 3.0 — 11 December 2026
+
+**Plex albums sorted like Plex does them, every server on your account, and a
+little holiday surprise.**
+
+- **New:** an artist's Plex albums are grouped the way Plex's own artist page
+  groups them: Albums, Singles & EPs, Live Albums, Compilations, Soundtracks and
+  more, each newest first, with the year on every album.
+- **New:** Plex search results show what each album is (album, single or EP,
+  live album and so on) and its year.
+- **New:** Jukebox plays from every Plex server your account can reach, not just
+  the first one. Each library shows which server it's on. If you linked Plex
+  before 3.0, Jukebox finds your other servers on its own the next time it
+  starts.
+- **New:** a "Christmas" easter egg has been added. Go find it. 🎄
+
 ## 2.8 — 26 November 2026
 
 **One search for everything, and A–Z jumps in long lists.**
